@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1eb">
+  <meta name="description" content="AuraHouse brings architecture, construction, and interiors together to create considered homes made for living.">
+  <title>AuraHouse — Built around your life</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='images/favicon.svg') }}">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preload" as="image" href="{{ url_for('static', filename='images/house-thumbnail.webp') }}" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="AuraHouse home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-name">Aura<span class="brand-light">House</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="primary-nav">
+        <a href="#about">Our approach</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#progress">Sample progress</a>
+        <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="cinematic-section" id="cinematic-experience" data-video-experience aria-labelledby="hero-title">
+      <div class="cinematic-stage" data-video-stage>
+        <video class="experience-video" data-scroll-video muted playsinline preload="metadata" poster="{{ url_for('static', filename='images/house-thumbnail.webp') }}" aria-label="AuraHouse construction film, controlled by scrolling">
+          <source src="{{ url_for('static', filename='media/house-animation.mp4') }}" type="video/mp4">
+          Your browser does not support HTML video.
+        </video>
+        <canvas class="experience-canvas" data-scroll-canvas role="img"
+          data-frame-manifest="{{ url_for('static', filename='media/house-frames/manifest.json') }}"
+          data-frame-base="{{ url_for('static', filename='media/house-frames/sheet-') }}"
+          aria-label="AuraHouse construction film, controlled by scrolling"></canvas>
+        <div class="video-endcard" data-video-endcard aria-hidden="true">
+          <img src="{{ url_for('static', filename='images/house-film-end.webp') }}" alt="">
+          <div class="endcard-shade" aria-hidden="true"></div>
+          <div class="endcard-content">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> THE JOURNEY, COMPLETE</p>
+            <h2>A home,<br>made <em>yours.</em></h2>
+            <div class="endcard-actions">
+              <a class="button button-outline" href="#about">Continue to the studio <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="video-shade" aria-hidden="true"></div>
+        <div class="experience-content">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> THOUGHTFULLY BUILT. TRULY YOURS.</p>
+          <h1 id="hero-title">A home,<br>made <em>yours.</em></h1>
+          <p class="experience-description">A considered journey from first sketch to the place you call home.</p>
+          <div class="hero-actions">
+            <a class="text-link text-link-light" href="#about">Explore the studio <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="video-instruction visually-hidden" data-video-instruction aria-live="polite"></p>
+        </div>
+        <div class="video-completion" aria-hidden="true">
+          <span class="video-percent" data-video-percent>00%</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="editorial-section section-wrap" id="about" aria-labelledby="editorial-title">
+      <div class="section-kicker reveal"><span>01</span><span class="kicker-rule"></span><span>THE AURAHOUSE WAY</span></div>
+      <div class="editorial-layout">
+        <div class="editorial-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> DESIGN FOR THE EVERYDAY</p>
+          <h2 class="section-title" id="editorial-title">Architecture<br>with a sense <em>of home.</em></h2>
+          <p>Good design is more than a beautiful elevation. It is the morning light across the table, a place for everyone to gather, and the quiet details that make daily life feel easier.</p>
+          <a class="text-link text-link-dark" href="#services">Explore how we work <span aria-hidden="true">↗</span></a>
+          <div class="editorial-note"><span>01 / 03</span><span>THOUGHTFUL BY DESIGN. BUILT TO LAST.</span></div>
+        </div>
+        <figure class="editorial-feature reveal" data-editorial-image>
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1500&q=85" srcset="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=82 900w, https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1500&q=85 1500w" sizes="(max-width: 720px) 100vw, 58vw" alt="Contemporary home and garden with warm materials and generous daylight" loading="lazy" decoding="async">
+          <figcaption><span>THE CEDAR HOUSE</span><span>BENGALURU · 2025</span></figcaption>
+          <span class="editorial-index" aria-hidden="true">A PLACE, MADE PERSONAL</span>
+        </figure>
+      </div>
+      <div class="editorial-detail reveal">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=760&q=80" alt="Warm, natural textures in a calm contemporary living space" loading="lazy" decoding="async">
+        <p><span>GOOD HOMES START WITH LISTENING.</span> One close-knit team carries your ideas from first conversation to the moment you turn the key.</p>
+        <a href="#process" aria-label="See our construction journey">Our process <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>02</span><span class="kicker-rule"></span><span>WHAT WE DO</span></div>
+        <div class="services-heading">
+          <h2 class="section-title reveal">One vision.<br><em>Every detail.</em></h2>
+          <p class="reveal">The whole journey, thoughtfully connected. No hand-offs. No lost-in-translation moments. Just one team that knows your home by heart.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <span class="service-number">01 / PLAN</span>
+            <div class="service-icon" aria-hidden="true">⌂</div>
+            <h3>Architecture</h3>
+            <p>Spaces shaped around your routines, your light, your particular way of being at home.</p>
+            <a href="#contact" aria-label="Ask about architecture">↗</a>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-number">02 / BUILD</span>
+            <div class="service-icon" aria-hidden="true">⌁</div>
+            <h3>Construction</h3>
+            <p>Good materials. Skilled hands. Straight answers and progress you can actually see.</p>
+            <a href="#progress" aria-label="See construction progress">↗</a>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-number">03 / FINISH</span>
+            <div class="service-icon" aria-hidden="true">◌</div>
+            <h3>Interiors</h3>
+            <p>Quietly confident finishes, considered for the everyday—not just the first impression.</p>
+            <a href="#projects" aria-label="Explore interior projects">↗</a>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-number">04 / BEGIN</span>
+            <div class="service-icon" aria-hidden="true">✳</div>
+            <h3>Consultation</h3>
+            <p>Have a plot, a sketch, or just a feeling? Let’s make the first conversation count.</p>
+            <a href="#contact" aria-label="Book a consultation">↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section section-wrap" id="projects">
+      <div class="section-kicker reveal"><span>03</span><span class="kicker-rule"></span><span>A FEW GOOD HOMES</span></div>
+      <div class="projects-heading">
+        <h2 class="section-title reveal">Made to belong.<br><em>Built to last.</em></h2>
+        <div class="project-heading-actions reveal">
+          <a class="text-link text-link-dark" href="#contact">Imagine yours here <span aria-hidden="true">↗</span></a>
+          <div class="project-arrows" aria-label="Project carousel controls">
+            <button type="button" class="project-arrow" data-project-previous aria-label="Show previous project">←</button>
+            <button type="button" class="project-arrow" data-project-next aria-label="Show next project">→</button>
+          </div>
+        </div>
+      </div>
+      <div class="project-grid" data-project-carousel tabindex="0" role="region" aria-label="House projects. Swipe or scroll horizontally to explore.">
+        {% for project in projects %}
+        <article class="project-card reveal">
+          <a href="#contact" class="project-image-link" aria-label="Discuss a home like {{ project.name }}">
+            <img src="{{ project.image }}" srcset="{{ project.image | replace('w=1400', 'w=700') }} 700w, {{ project.image | replace('w=1400', 'w=1200') }} 1200w, {{ project.image }} 1400w" sizes="(max-width: 720px) 88vw, 76vw" alt="{{ project.alt }}" loading="lazy" decoding="async" draggable="false">
+            <span class="project-open" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-meta"><span>{{ project.location }}</span><span>{{ project.type }}</span></div>
+          <h3><span>{{ project.number }}</span>{{ project.name }}</h3>
+        </article>
+        {% endfor %}
+      </div>
+      <div class="project-carousel-footer">
+        <div class="project-dots" data-project-dots aria-label="Choose a project"></div>
+        <span class="project-swipe-hint"><span aria-hidden="true">↔</span> SWIPE TO EXPLORE</span>
+      </div>
+    </section>
+
+    <section class="process-section" id="process">
+      <div class="section-wrap process-layout">
+        <div class="process-intro">
+          <div class="section-kicker reveal"><span>04</span><span class="kicker-rule"></span><span>FROM IDEA TO HOME</span></div>
+          <h2 class="section-title reveal">A clear path<br>to <em>your front door.</em></h2>
+          <p class="reveal">Building a home is a big undertaking. Knowing what comes next makes all the difference.</p>
+          <a class="button button-outline reveal" href="#contact">Talk through your project <span aria-hidden="true">↗</span></a>
+        </div>
+        <ol class="process-list">
+          <li class="process-item reveal"><span class="process-index">01</span><div><h3>Listen & discover</h3><p>Your needs, your site, your budget. A good conversation is where the right plan starts.</p></div><span class="process-duration">WEEK 01—02</span></li>
+          <li class="process-item reveal"><span class="process-index">02</span><div><h3>Design & refine</h3><p>We shape the concept together, then work through every detail until it feels right.</p></div><span class="process-duration">WEEK 03—08</span></li>
+          <li class="process-item reveal"><span class="process-index">03</span><div><h3>Build with care</h3><p>One accountable team, clear milestones, and regular updates from ground-breaking on.</p></div><span class="process-duration">MONTH 03—12</span></li>
+          <li class="process-item reveal"><span class="process-index">04</span><div><h3>Welcome home</h3><p>We walk every room together, take care of the last details, and hand over the keys.</p></div><span class="process-duration">THE BEST DAY</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="progress-section section-wrap" id="progress">
+      <div class="section-kicker reveal"><span>05</span><span class="kicker-rule"></span><span>BUILDING, IN THE OPEN</span></div>
+      <div class="progress-heading">
+        <div class="reveal"><p class="eyebrow">AN ILLUSTRATIVE PROJECT SNAPSHOT</p><h2 class="section-title">The Cedar House<br><em>is taking shape.</em></h2></div>
+        <div class="progress-overall reveal"><span class="progress-overall-label">OVERALL COMPLETE</span><div><strong data-progress-total>{{ (((progress.stages | sum(attribute="percent")) / (progress.stages | length)) | round | int) }}</strong><span>%</span></div><span class="progress-location">{{ progress.location }}</span></div>
+      </div>
+      <div class="progress-panel reveal">
+        <div class="progress-panel-top"><span>CONSTRUCTION SNAPSHOT <i></i> SAMPLE PROJECT DATA</span><span>ILLUSTRATIVE ONLY</span></div>
+        <div class="progress-stages">
+          {% for stage in progress.stages %}
+          <div class="stage-row" data-stage data-percent="{{ stage.percent }}">
+            <div class="stage-name"><span class="stage-status" aria-hidden="true"></span><span>{{ stage.name }}</span><span class="stage-state">{% if stage.percent == 100 %}Complete{% elif stage.percent == 0 %}Upcoming{% else %}In progress{% endif %}</span></div>
+            <div class="stage-track" role="progressbar" aria-label="{{ stage.name }}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ stage.percent }}"><span class="stage-fill" style="--stage-progress: {{ stage.percent }}%"></span></div>
+            <span class="stage-percent">{{ stage.percent }}%</span>
+          </div>
+          {% endfor %}
+        </div>
+        <p class="progress-footnote"><span aria-hidden="true">↗</span> These milestones are illustrative sample data and are not a live client project.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-layout">
+        <div class="contact-copy reveal">
+          <div class="section-kicker section-kicker-light"><span>06</span><span class="kicker-rule"></span><span>YOUR STORY STARTS HERE</span></div>
+          <h2>Let's make<br>room for <em>you.</em></h2>
+          <p>Tell us what you’re dreaming about. We’ll take it from there—with a good conversation, never a hard sell.</p>
+          <a class="contact-email" href="mailto:hello@aurahouse.in">hello@aurahouse.in <span aria-hidden="true">↗</span></a>
+          <div class="contact-details"><span>Bengaluru, Karnataka</span><span>Mon—Sat · 9:30 am—6:00 pm</span></div>
+        </div>
+        <form class="contact-form reveal" id="contact-form">
+          <p class="form-intro">A few details, and we’ll be in touch.</p>
+          <label for="name">Your name <span>*</span></label>
+          <input id="name" name="name" autocomplete="name" required maxlength="100" placeholder="How should we address you?">
+          <div class="form-row">
+            <div><label for="email">Email address <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></div>
+            <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="+91"></div>
+          </div>
+          <label for="message">Tell us a little about your project <span>*</span></label>
+          <textarea id="message" name="message" rows="3" required maxlength="3000" placeholder="A plot, a plan, or just the beginning of an idea..."></textarea>
+          <button class="button button-light" type="submit">Start a conversation <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="form-privacy">Your details stay with our team. We’ll only use them to follow up on your enquiry.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top" aria-label="AuraHouse home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand-name">Aura<span class="brand-light">House</span></span></a>
+    <span>Thoughtfully built. Truly yours.</span>
+    <span>© <span id="year"></span> AuraHouse</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>

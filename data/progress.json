@@ -1,0 +1,11 @@
+{
+  "projectName": "The Cedar House",
+  "location": "Bengaluru, Karnataka",
+  "stages": [
+    { "name": "Foundation", "percent": 100 },
+    { "name": "Structural work", "percent": 80 },
+    { "name": "Roofing", "percent": 60 },
+    { "name": "Electrical work", "percent": 30 },
+    { "name": "Interior design", "percent": 0 }
+  ]
+}

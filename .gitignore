@@ -1,0 +1,12 @@
+/.github/modernize/.runtime/
+/__pycache__/
+/.venv/
+/venv/
+*.py[cod]
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+/data/inquiries.json

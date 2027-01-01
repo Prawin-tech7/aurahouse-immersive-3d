@@ -1,0 +1,66 @@
+[
+  {
+    "number": "01",
+    "name": "The Cedar House",
+    "location": "Bengaluru, Karnataka",
+    "type": "Custom home · 3,200 sq ft",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+    "alt": "Modern home surrounded by warm landscaping at dusk"
+  },
+  {
+    "number": "02",
+    "name": "Courtyard 09",
+    "location": "Mysuru, Karnataka",
+    "type": "Architecture · 2,450 sq ft",
+    "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
+    "alt": "Sunlit contemporary home interior opening toward a courtyard"
+  },
+  {
+    "number": "03",
+    "name": "Stillwater Residence",
+    "location": "Coorg, Karnataka",
+    "type": "Build + interiors · 4,100 sq ft",
+    "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
+    "alt": "Quiet, modern residence with natural materials and garden views"
+  },
+  {
+    "number": "04",
+    "name": "The Quiet Courtyard",
+    "location": "Chennai, Tamil Nadu",
+    "type": "Architecture · 2,800 sq ft",
+    "image": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
+    "alt": "Serene home courtyard framed by warm natural stone and greenery"
+  },
+  {
+    "number": "05",
+    "name": "Alder & Light",
+    "location": "Pune, Maharashtra",
+    "type": "Custom home · 3,600 sq ft",
+    "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
+    "alt": "Modern living space with natural finishes and wide garden views"
+  },
+  {
+    "number": "06",
+    "name": "The Blue Hour",
+    "location": "Hyderabad, Telangana",
+    "type": "Build + interiors · 3,050 sq ft",
+    "image": "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
+    "alt": "Contemporary residential architecture with sculptural materials"
+  },
+  {
+    "number": "07",
+    "name": "Palm House",
+    "location": "Goa",
+    "type": "Architecture · 2,900 sq ft",
+    "image": "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1400&q=85",
+    "alt": "Light-filled tropical home with natural textures and open living spaces"
+  },
+  {
+    "number": "08",
+    "name": "Solace House",
+    "location": "Pondicherry",
+    "type": "Custom home · 3,400 sq ft",
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85",
+    "alt": "Thoughtful contemporary home interior with warm colors and clean lines"
+  }
+]
